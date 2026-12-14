@@ -10,3 +10,7 @@
 
 **Database & Cache**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-B91C1C?style=flat-square&logo=redis&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-B91C1C?style=flat-square&logo=flyway&logoColor=white)
+
+### GitHub Readme Stats
+
+[![Winter100 GitHub 활동 통계](https://github-readme-stats.vercel.app/api?username=Winter100&show_icons=true&hide_border=true&locale=kr)](https://github.com/anuraghazra/github-readme-stats)
