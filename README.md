@@ -9,4 +9,11 @@ Next.js와 Spring Boot로 웹 서비스를 만들고, 배포 후 운영까지 �
 
 ## 기술 스택
 
-Next.js · TypeScript · Spring Boot · PostgreSQL
+**Frontend**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F766E?style=flat-square&logo=tailwindcss&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack_Query-B42318?style=flat-square&logo=reactquery&logoColor=white)
+
+**Backend**  
+![Java 21](https://img.shields.io/badge/Java_21-B45309?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3D7622?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-3D7622?style=flat-square&logo=springsecurity&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-C61049?style=flat-square&logo=nestjs&logoColor=white)
+
+**Database & Cache**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-B91C1C?style=flat-square&logo=redis&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-B91C1C?style=flat-square&logo=flyway&logoColor=white)
