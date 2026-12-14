@@ -22,3 +22,5 @@
 ### GitHub Readme Stats
 
 [![Winter100 GitHub 활동 통계](https://github-readme-stats.vercel.app/api?username=Winter100&show_icons=true&theme=github_dark&bg_color=0D172A&title_color=93C5FD&text_color=E2E8F0&icon_color=60A5FA&hide_border=false&border_color=476184&border_radius=12&locale=kr)](https://github.com/anuraghazra/github-readme-stats)
+
+![](https://capsule-render.vercel.app/api?type=waving&color=0:0D172A,60:1E3A63,100:476184&height=108&section=footer)
