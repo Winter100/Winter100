@@ -1,4 +1,10 @@
+![](https://capsule-render.vercel.app/api?type=waving&color=0:0D172A,60:1E3A63,100:476184&height=108&section=header)
+
 # 안녕하세요, 전성원입니다
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=17&amp;duration=3200&amp;pause=1400&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=420&amp;height=40&amp;lines=Full-Stack+Web+Developer;Next.js+%26+Spring+Boot" alt="Full-Stack Web Developer · Next.js &amp; Spring Boot" />
+</p>
 
 ## 기술 스택
 
